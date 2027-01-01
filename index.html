@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>محمد مبروك | اقتصاد وتحليل بيانات</title>
+  <meta name="description" content="الموقع الشخصي لمحمد مبروك — طالب اقتصاد وعلوم سياسية (جامعة الإسكندرية 2026)، مهتم بالاقتصاد القياسي، تحليل الأسواق المالية، والتمويل الإسلامي.">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skip">تخطي إلى المحتوى</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Mohamed Mabrouk">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span class="brand-name" data-i18n="brandName">محمد مبروك</span>
+      </a>
+
+      <nav class="site-nav" aria-label="التنقل الرئيسي" data-i18n-aria="navLabel">
+        <a href="#projects" data-i18n="navProjects">المشاريع</a>
+        <a href="#stack" data-i18n="navStack">الأدوات</a>
+        <a href="#contact" data-i18n="navContact">التواصل</a>
+        <button type="button" id="lang-toggle" class="lang-btn" aria-label="Switch language to English">
+          <span class="lang-code">EN</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section id="top" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <p class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="heroBadge">اقتصاد وعلوم سياسية — جامعة الإسكندرية 2026</span>
+          </p>
+          <h1 class="hero-title" data-i18n="heroName">محمد مبروك</h1>
+          <p class="hero-subtitle" data-i18n="heroRole">تحليل البيانات المالية • الاقتصاد القياسي • أبحاث التمويل الإسلامي</p>
+          <p class="hero-description" data-i18n="heroBio">
+            أعمل على تحويل البيانات الاقتصادية وأسواق المال إلى نماذج قياسية وأدوات تحليل عملية، مع تركيز خاص على البورصة المصرية، المؤشرات الكلية المقارنة، ومعايير الفرز الشرعي.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary" data-i18n="ctaProjects">استعرض المشاريع</a>
+            <a href="#contact" class="btn btn-secondary" data-i18n="ctaContact">تواصل معي</a>
+          </div>
+        </div>
+
+        <aside class="hero-summary" aria-label="ملخص التركيز البحثي" data-i18n-aria="summaryLabel">
+          <div class="summary-card">
+            <span class="summary-label" data-i18n="sumEduLabel">التخصص الأكاديمي</span>
+            <strong class="summary-value" data-i18n="sumEduValue">اقتصاد وعلوم سياسية (2026)</strong>
+          </div>
+          <div class="summary-card">
+            <span class="summary-label" data-i18n="sumFocusLabel">مجالات الاهتمام</span>
+            <strong class="summary-value" data-i18n="sumFocusValue">السلاسل الزمنية والأسواق الناشئة</strong>
+          </div>
+          <div class="summary-card">
+            <span class="summary-label" data-i18n="sumStandardsLabel">أطر التقييم</span>
+            <strong class="summary-value" data-i18n="sumStandardsValue">AAOIFI 21 &amp; EGX33</strong>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker" data-i18n="projectsKicker">أعمال مختارة</p>
+            <h2 class="section-title" data-i18n="projectsTitle">المشاريع والأبحاث</h2>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="تصفية المشاريع" data-i18n-aria="filterAria">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true" data-i18n="filterAll">الكل</button>
+            <button type="button" class="filter-btn" data-filter="markets" aria-pressed="false" data-i18n="filterMarkets">الأسواق المالية</button>
+            <button type="button" class="filter-btn" data-filter="econometrics" aria-pressed="false" data-i18n="filterEconometrics">الاقتصاد القياسي</button>
+            <button type="button" class="filter-btn" data-filter="islamic-finance" aria-pressed="false" data-i18n="filterIslamic">التمويل الإسلامي</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project 1: egx-pulse -->
+          <article class="project-card" data-categories="markets">
+            <div class="project-meta">
+              <span class="project-type" data-i18n="p1Type">تحليل أسواق</span>
+              <span class="badge badge-active" data-i18n="p1Status">أداة تطبيقية</span>
+            </div>
+            <h3 class="project-title" data-i18n="p1Title">egx-pulse</h3>
+            <p class="project-desc" data-i18n="p1Desc">
+              أداة وتطبيق لمتابعة وتحليل أداء البورصة المصرية، تتيح تنظيم بيانات الأسعار وأحجام التداول ومتابعة حركة الأسهم والمؤشرات بصورة واضحة وسريعة.
+            </p>
+            <ul class="tag-list" aria-label="التقنيات المستخدمة">
+              <li>Python</li>
+              <li>pandas</li>
+              <li>yfinance</li>
+              <li>EGX</li>
+            </ul>
+            <div class="project-footer">
+              <a href="https://github.com/MohammedMabrouk9/egx-pulse" target="_blank" rel="noopener noreferrer" class="text-link">
+                <span data-i18n="p1Link">عرض على GitHub</span>
+                <span class="arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2: Graduation Thesis -->
+          <article class="project-card" data-categories="econometrics islamic-finance">
+            <div class="project-meta">
+              <span class="project-type" data-i18n="p2Type">بحث أكاديمي</span>
+              <span class="badge badge-neutral" data-i18n="p2Status">1991–2024</span>
+            </div>
+            <h3 class="project-title" data-i18n="p2Title">بحث التخرج: دراسة قياسية مقارنة</h3>
+            <p class="project-desc" data-i18n="p2Desc">
+              دراسة قياسية مقارنة خلال الفترة (1991–2024) لعينة من الدول الإسلامية المختارة، تعتمد على بيانات البنك الدولي واختبارات السلاسل الزمنية لتحليل المؤشرات الكلية.
+            </p>
+            <ul class="tag-list" aria-label="الأدوات المستخدمة">
+              <li>EViews</li>
+              <li>wbgapi</li>
+              <li>Python</li>
+              <li>Time Series</li>
+            </ul>
+            <div class="project-footer">
+              <span class="meta-note" data-i18n="p2Note">جامعة الإسكندرية • دفعة 2026</span>
+            </div>
+          </article>
+
+          <!-- Project 3: Shariah Screening Engine -->
+          <article class="project-card" data-categories="markets islamic-finance">
+            <div class="project-meta">
+              <span class="project-type" data-i18n="p3Type">تمويل إسلامي</span>
+              <span class="badge badge-dev" data-i18n="p3Status">قيد التطوير</span>
+            </div>
+            <h3 class="project-title" data-i18n="p3Title">محرك فرز شرعي وتطهير</h3>
+            <p class="project-desc" data-i18n="p3Desc">
+              إطار عمل تحليلي للمقارنة المنهجية بين معيار AAOIFI رقم 21 ومنهجية مؤشر EGX33، مع أتمتة احتساب النسب المالية ومعاملات التطهير للشركات المدرجة.
+            </p>
+            <ul class="tag-list" aria-label="المعايير والأدوات">
+              <li>AAOIFI 21</li>
+              <li>EGX33</li>
+              <li>Python</li>
+              <li>Excel</li>
+            </ul>
+            <div class="project-footer">
+              <span class="meta-note" data-i18n="p3Note">المرحلة: تصميم قواعد المقارنة والاختبار</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stack & Tools -->
+    <section id="stack" class="section section-alt">
+      <div class="container">
+        <div class="section-header section-header-stacked">
+          <p class="section-kicker" data-i18n="stackKicker">بيئة العمل</p>
+          <h2 class="section-title" data-i18n="stackTitle">المهارات والأدوات التقنية</h2>
+          <p class="section-lead" data-i18n="stackLead">
+            مجموعة الأدوات التي أعتمد عليها في سحب البيانات، التقدير القياسي، وبناء النماذج المالية القابلة للمراجعة.
+          </p>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-card">
+            <div class="stack-head">
+              <h3 data-i18n="s1Title">Python للبيانات والأسواق</h3>
+              <span class="stack-pill">Code</span>
+            </div>
+            <p data-i18n="s1Desc">تنظيف السلاسل الزمنية وسحب البيانات الاقتصادية والمالية تلقائيًا لبناء تحليلات متجددة.</p>
+            <div class="stack-items">
+              <span>pandas</span>
+              <span>wbgapi</span>
+              <span>yfinance</span>
+            </div>
+          </div>
+
+          <div class="stack-card">
+            <div class="stack-head">
+              <h3 data-i18n="s2Title">النمذجة والاختبارات القياسية</h3>
+              <span class="stack-pill">Econometrics</span>
+            </div>
+            <p data-i18n="s2Desc">اختبارات الاستقرار والتكامل المشترك، وتقدير نماذج السلاسل الزمنية والبيانات الطولية المقارنة.</p>
+            <div class="stack-items">
+              <span>EViews</span>
+            </div>
+          </div>
+
+          <div class="stack-card">
+            <div class="stack-head">
+              <h3 data-i18n="s3Title">التحليل المالي وجداول البيانات</h3>
+              <span class="stack-pill">Modeling</span>
+            </div>
+            <p data-i18n="s3Desc">إعداد نماذج الفرز الشرعي، حساب نسب التطهير، ومراجعة المؤشرات المالية والقياسية.</p>
+            <div class="stack-items">
+              <span>Excel</span>
+            </div>
+          </div>
+
+          <div class="stack-card">
+            <div class="stack-head">
+              <h3 data-i18n="s4Title">إدارة الإصدارات والنشر</h3>
+              <span class="stack-pill">Workflow</span>
+            </div>
+            <p data-i18n="s4Desc">تنظيم الأكواد، توثيق خطوات البحث، واستضافة الأدوات والمشاريع بشكل مفتوح وموثق.</p>
+            <div class="stack-items">
+              <span>GitHub</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Links -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-box">
+          <div class="contact-copy">
+            <p class="section-kicker" data-i18n="contactKicker">التواصل</p>
+            <h2 class="section-title" data-i18n="contactTitle">لنتواصل حول البيانات والأبحاث</h2>
+            <p class="contact-desc" data-i18n="contactDesc">
+              متاح للتعاون في أبحاث الاقتصاد القياسي، مشاريع تحليل الأسواق المالية، أو فرص التدريب والعمل في تحليل البيانات.
+            </p>
+          </div>
+
+          <div class="contact-links">
+            <a href="https://github.com/MohammedMabrouk9" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <div>
+                <span class="contact-label">GitHub</span>
+                <span class="contact-handle">@MohammedMabrouk9</span>
+              </div>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/mohamedmabrouk" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <div>
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-handle">in/mohamedmabrouk</span>
+              </div>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <div class="contact-item contact-email-row">
+              <a href="mailto:mohamed.mabrouk@example.com" class="email-link">
+                <span class="contact-label" data-i18n="emailLabel">البريد الإلكتروني</span>
+                <span class="contact-handle" id="email-text">mohamed.mabrouk@example.com</span>
+              </a>
+              <button type="button" id="copy-email" class="copy-btn" data-i18n="copyBtn">نسخ</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footerCopy">© 2026 محمد مبروك — مبني بصفحة ساكنة خفيفة وجاهزة لـ GitHub Pages.</p>
+      <a href="#top" class="back-top" data-i18n="backToTop">العودة للأعلى ↑</a>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
