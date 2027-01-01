@@ -3,7 +3,7 @@
     ar: {
       pageTitle: "محمد مبروك | اقتصاد وتحليل بيانات",
       pageDescription:
-        "الموقع الشخصي لمحمد مبروك — طالب اقتصاد وعلوم سياسية (جامعة الإسكندرية 2026)، مهتم بالاقتصاد القياسي، تحليل الأسواق المالية، والتمويل الإسلامي.",
+        "الموقع الشخصي لمحمد مبروك — خريج اقتصاد وعلوم سياسية (جامعة الإسكندرية 2026)، مهتم بالاقتصاد القياسي، تحليل الأسواق المالية، والتمويل الإسلامي.",
       skip: "تخطي إلى المحتوى",
       brandName: "محمد مبروك",
       navLabel: "التنقل الرئيسي",
@@ -63,6 +63,13 @@
       s3Desc: "إعداد نماذج الفرز الشرعي، حساب نسب التطهير، ومراجعة المؤشرات المالية والقياسية.",
       s4Title: "إدارة الإصدارات والنشر",
       s4Desc: "تنظيم الأكواد، توثيق خطوات البحث، واستضافة الأدوات والمشاريع بشكل مفتوح وموثق.",
+      certTitle: "الشهادات والدورات",
+      c1Title: "برنامج مهارات الذكاء الاصطناعي المهنية",
+      c1Desc: "برنامج مقدم من ALX Africa، مايو – يونيو 2024.",
+      c2Title: "منحة FutureSkills4All",
+      c2Desc: "من برنامج الأمم المتحدة الإنمائي ومؤسسة محمد بن راشد آل مكتوم للمعرفة، بالتعاون مع Coursera.",
+      c3Title: "دورات مكتملة على Coursera",
+      c3Desc: "دورات في تحليل البيانات والذكاء الاصطناعي ومهارات العمل.",
       contactKicker: "التواصل",
       contactTitle: "لنتواصل حول البيانات والأبحاث",
       contactDesc:
@@ -136,6 +143,13 @@
       s3Desc: "Structured Shariah ratio templates, purification schedules, and auditable financial checks.",
       s4Title: "Version Control & Publishing",
       s4Desc: "Managing research codebases, documenting workflows, and deploying lightweight static tools.",
+      certTitle: "Certificates & Courses",
+      c1Title: "AI Career Essentials Program",
+      c1Desc: "Delivered by ALX Africa, May – June 2024.",
+      c2Title: "FutureSkills4All Scholarship",
+      c2Desc: "From UNDP and the Mohammed bin Rashid Al Maktoum Knowledge Foundation, with Coursera.",
+      c3Title: "Completed Coursera Courses",
+      c3Desc: "Courses in data analysis, AI, and workplace skills.",
       contactKicker: "Contact",
       contactTitle: "Connect on Data & Research",
       contactDesc:
